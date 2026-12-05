@@ -3,113 +3,318 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Política de privacidad de Kimchi</title>
-<style>
-  :root { --ink: #17171a; --muted: #5f5b68; --bg: #fff7ea; --card: #ffffff; --accent: #2bb673; }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--ink);
-         font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
-  article { background: var(--card); border-radius: 20px; padding: 28px 24px; }
-  h1 { font-size: 28px; line-height: 1.2; margin: 0 0 4px; }
-  h2 { font-size: 19px; margin: 28px 0 6px; }
-  p, li { margin: 0 0 10px; }
-  ul { padding-left: 20px; }
-  .date { color: var(--muted); margin-bottom: 20px; }
-  a { color: #1d7f52; }
-  strong { font-weight: 650; }
-</style>
+<title>Política de privacidad · Kimchi</title>
+<meta name="description" content="Política de privacidad de Kimchi, contador de calorías para Android.">
+<link rel="stylesheet" href="legal.css">
 </head>
 <body>
 <main>
+<header class="top">
+  <a class="brand" href="index.html">Kimchi</a>
+  <nav class="docs">
+    <a href="privacidad.html" aria-current="page">Privacidad</a>
+    <a href="terminos.html">Términos y condiciones</a>
+  </nav>
+</header>
+
 <article>
-<h1>Política de privacidad de Kimchi</h1>
-<p class="date">Vigente desde el 5 de diciembre de 2026</p>
+<h1>Política de privacidad</h1>
+<p class="meta">Versión 1.0 · Vigente desde el 5 de diciembre de 2026</p>
 
-<p>Kimchi es un contador de calorías para Android hecho por Gugueh. Esta política
-explica qué datos usa la app, dónde quedan y con quién se comparten. En resumen:
-<strong>todo lo que registras queda en tu teléfono</strong>. Kimchi no tiene cuentas de
-usuario, no tiene servidores propios que guarden tus datos, no muestra publicidad y no
-vende ni comparte tus datos para publicidad.</p>
+<p>Esta Política de privacidad describe cómo la aplicación <strong>Kimchi</strong> (en
+adelante, "la App") trata la información de quienes la usan (en adelante, "el Usuario"
+o "tú"). Debe leerse junto con los <a href="terminos.html">Términos y condiciones</a>.
+Al instalar y usar la App aceptas esta Política. Si no estás de acuerdo con ella, no
+uses la App.</p>
 
-<h2>1. Lo que guardas en la app</h2>
-<p>Para calcular tu meta y llevar tu registro, la app guarda en tu teléfono:</p>
-<ul>
-  <li>Las respuestas del recorrido inicial: edad, sexo, altura, peso, objetivo, nivel de
-  actividad y el nombre que le pongas a tu yaguareté.</li>
-  <li>Tus comidas, el agua, el peso y la actividad que cargues.</li>
-  <li>Tus recordatorios y preferencias.</li>
-</ul>
-<p>Estos datos quedan en el almacenamiento interno de la app. Nadie más, ni Gugueh,
-puede verlos. Si exportas una copia de seguridad, se guarda en el lugar que elijas.</p>
+<section class="summary" aria-label="Resumen">
+  <h2>En pocas palabras</h2>
+  <ul>
+    <li>Lo que registras en la App se guarda en tu teléfono. El Responsable no opera
+    servidores que reciban ni almacenen tus datos.</li>
+    <li>No hay cuentas de usuario, publicidad, herramientas de analítica ni rastreo.</li>
+    <li>Tus datos no se venden ni se ceden con fines comerciales.</li>
+    <li>Algunas funciones opcionales se comunican con servicios de terceros (punto 7).
+    Cuándo y qué se envía depende de lo que tú elijas.</li>
+    <li>Puedes borrar tus datos en cualquier momento (punto 11).</li>
+  </ul>
+  <p style="margin:10px 0 0">Este resumen no reemplaza el texto completo.</p>
+</section>
 
-<h2>2. Health Connect (pasos y entrenamientos)</h2>
-<p>Si das permiso, Kimchi lee de Health Connect tus <strong>pasos</strong> y tus
-<strong>sesiones de ejercicio</strong> para mostrarlos en la app y calcular las calorías que
-quemaste. Kimchi solo lee estos datos, no escribe nada en Health Connect.</p>
-<ul>
-  <li>Los datos de Health Connect se usan únicamente para mostrarte tu actividad dentro
-  de la app y nunca salen de tu teléfono.</li>
-  <li>No se transfieren a terceros, no se usan para publicidad, no se venden y no se
-  usan para evaluar créditos ni nada parecido.</li>
-  <li>Puedes quitar el permiso cuando quieras desde Health Connect o desde los ajustes
-  del teléfono.</li>
-</ul>
-<p>El uso de la información recibida de Health Connect cumple con la
-<a href="https://support.google.com/googleplay/android-developer/answer/12991134">política de
-permisos de Health Connect</a>, incluidos los requisitos de uso limitado.</p>
+<h2 id="indice">Índice</h2>
+<ol class="toc">
+  <li><a href="#responsable">Responsable</a></li>
+  <li><a href="#definiciones">Definiciones</a></li>
+  <li><a href="#principio">Cómo funciona la App</a></li>
+  <li><a href="#datos">Datos que trata la App</a></li>
+  <li><a href="#salud">Datos de salud y Health Connect</a></li>
+  <li><a href="#permisos">Permisos del teléfono</a></li>
+  <li><a href="#terceros">Servicios de terceros</a></li>
+  <li><a href="#no">Lo que la App no hace</a></li>
+  <li><a href="#base">Consentimiento y finalidad</a></li>
+  <li><a href="#conservacion">Conservación</a></li>
+  <li><a href="#derechos">Tus derechos y cómo borrar tus datos</a></li>
+  <li><a href="#seguridad">Seguridad</a></li>
+  <li><a href="#transferencias">Transferencias internacionales</a></li>
+  <li><a href="#menores">Menores de edad</a></li>
+  <li><a href="#cambios">Cambios a esta Política</a></li>
+  <li><a href="#contacto">Contacto y autoridad de control</a></li>
+</ol>
 
-<h2>3. Cámara y fotos</h2>
-<p>La cámara se usa para leer el código de barras de un producto y, si quieres, para
-sacarle una foto a tu plato. Las fotos se analizan en tu teléfono o, si elegiste un
-proveedor de IA propio, se envían a ese proveedor (punto 4). Kimchi no sube fotos a
-ningún servidor propio.</p>
-
-<h2>4. Inteligencia artificial</h2>
-<p>La función "Describir" entiende lo que comiste a partir de un texto o una foto. Puedes
-usarla de dos formas:</p>
-<ul>
-  <li><strong>Con el modelo dentro del teléfono:</strong> el modelo se descarga una sola
-  vez desde su página pública y después funciona sin internet. Lo que escribes y las
-  fotos no salen del teléfono.</li>
-  <li><strong>Con tu propia cuenta de un proveedor</strong> (Anthropic, OpenAI o Google):
-  si cargas tu clave, el texto y la foto de la comida van directo desde tu teléfono a ese
-  proveedor para que responda. Se rigen por su política de privacidad. Tu clave queda
-  cifrada en tu teléfono y Kimchi no ve esos mensajes.</li>
-</ul>
-
-<h2>5. Productos con código de barras</h2>
-<p>Si escaneas un producto que no está en la tabla de la app, Kimchi consulta el código
-de barras en <a href="https://world.openfoodfacts.org">Open Food Facts</a>, una base
-pública de alimentos. Solo se envía el código del producto, nunca datos tuyos.</p>
-
-<h2>6. Notificaciones</h2>
-<p>Los recordatorios se programan en tu teléfono. No pasan por ningún servidor.</p>
-
-<h2>7. Cómo borrar tus datos</h2>
-<ul>
-  <li>Puedes borrar comidas sueltas desde la app.</li>
-  <li>Desde la home, "Rehacer el recorrido inicial" borra tu plan y todo lo que
-  registraste.</li>
-  <li>Al desinstalar la app se borra todo lo que guardó en el teléfono.</li>
-</ul>
-<p>Como no hay cuentas ni servidores con tus datos, no hay nada más que pedir que se
-borre.</p>
-
-<h2>8. Menores</h2>
-<p>Kimchi está pensada para mayores de 18 años y no está dirigida a niños.</p>
-
-<h2>9. Salud</h2>
-<p>Kimchi da estimaciones y sugerencias generales. No reemplaza la consulta con un
-profesional de la salud.</p>
-
-<h2>10. Cambios</h2>
-<p>Si esta política cambia, se publica acá con la nueva fecha de vigencia.</p>
-
-<h2>11. Contacto</h2>
-<p>Para cualquier consulta sobre privacidad, escribe a
+<h2 id="responsable">1. Responsable</h2>
+<p>El responsable de la App y de esta Política es <strong>Gugueh</strong>, desarrollador
+independiente con domicilio en la República Argentina (en adelante, "el
+Responsable"). Puedes contactarlo en
 <a href="mailto:gugueh.design@gmail.com">gugueh.design@gmail.com</a>.</p>
+<p>Como la App no envía tus datos al Responsable, el Responsable no tiene acceso a la
+información que registras ni puede consultarla, modificarla o entregarla a nadie.</p>
+
+<h2 id="definiciones">2. Definiciones</h2>
+<ul>
+  <li><strong>Datos personales:</strong> información referida a una persona humana
+  identificada o identificable, según la Ley 25.326 de Protección de los Datos
+  Personales.</li>
+  <li><strong>Datos sensibles:</strong> entre otros, los datos referidos a la salud. El
+  peso, la alimentación y la actividad física pueden considerarse datos de salud.</li>
+  <li><strong>Dispositivo:</strong> el teléfono o tableta Android donde está instalada
+  la App.</li>
+  <li><strong>Servicios de terceros:</strong> servicios que no son del Responsable y a
+  los que la App se conecta solo para las funciones descritas en el punto 7.</li>
+</ul>
+
+<h2 id="principio">3. Cómo funciona la App</h2>
+<p>La App está diseñada para funcionar en el Dispositivo. La información que ingresas
+se guarda en el almacenamiento privado que Android asigna a la App, al que otras
+aplicaciones no pueden acceder en condiciones normales de uso. La tabla de alimentos y
+las recetas vienen incluidas en la App y se consultan sin conexión.</p>
+<p>La App solo se conecta a internet para las funciones opcionales del punto 7, cuando
+tú las usas.</p>
+
+<h2 id="datos">4. Datos que trata la App</h2>
+<p>La App trata los siguientes datos <strong>en el Dispositivo</strong>. Todos los
+ingresas tú, o los autorizas expresamente desde los permisos del teléfono.</p>
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr><th>Dato</th><th>Para qué se usa</th><th>Dónde queda</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Respuestas del recorrido inicial: edad, sexo, altura, peso, objetivo,
+      ritmo, nivel de actividad, preferencias y nombre de tu mascota</td>
+      <td>Calcular tu meta de calorías y macronutrientes y personalizar la App</td>
+      <td>Dispositivo</td></tr>
+    <tr><td>Comidas, porciones, agua y peso que registras</td>
+      <td>Llevar tu registro diario, tus totales y tu progreso</td>
+      <td>Dispositivo</td></tr>
+    <tr><td>Alimentos y productos que cargas a mano</td>
+      <td>Volver a usarlos en tus registros</td>
+      <td>Dispositivo</td></tr>
+    <tr><td>Pasos y sesiones de ejercicio (si das permiso a Health Connect)</td>
+      <td>Mostrar tu actividad y estimar las calorías que gastaste</td>
+      <td>Dispositivo (punto 5)</td></tr>
+    <tr><td>Fotos de comidas y códigos de barras</td>
+      <td>Reconocer lo que comiste o el producto escaneado</td>
+      <td>Dispositivo; ver punto 7 si usas un proveedor de IA o Open Food Facts</td></tr>
+    <tr><td>Textos que escribes para describir una comida</td>
+      <td>Identificar los alimentos y sus cantidades</td>
+      <td>Dispositivo; ver punto 7 si usas un proveedor de IA</td></tr>
+    <tr><td>Clave de API de un proveedor de IA (opcional)</td>
+      <td>Conectar la App con tu propia cuenta de ese proveedor</td>
+      <td>Almacenamiento cifrado del sistema Android</td></tr>
+    <tr><td>Recordatorios y ajustes</td>
+      <td>Avisarte a la hora que elijas y recordar tus preferencias</td>
+      <td>Dispositivo</td></tr>
+    <tr><td>Registro de errores técnicos</td>
+      <td>Ayudar a diagnosticar fallas de la App</td>
+      <td>Dispositivo; solo sale si tú lo copias y lo compartes</td></tr>
+  </tbody>
+</table>
+</div>
+<p>La App no solicita tu nombre real, tu email, tu número de teléfono, tu ubicación ni
+tu lista de contactos.</p>
+
+<h2 id="salud">5. Datos de salud y Health Connect</h2>
+<p>Si lo autorizas, la App <strong>lee</strong> de Health Connect, la plataforma de
+Android para datos de salud, los siguientes tipos de datos:</p>
+<ul>
+  <li><strong>Pasos</strong> (<code>READ_STEPS</code>).</li>
+  <li><strong>Sesiones de ejercicio</strong> (<code>READ_EXERCISE</code>).</li>
+</ul>
+<p>La App no escribe ni modifica datos en Health Connect. Respecto de esa información:</p>
+<ul>
+  <li>Se usa únicamente para mostrarte tu actividad dentro de la App y estimar las
+  calorías que gastaste.</li>
+  <li>Se procesa en el Dispositivo y la App no la transmite a ningún servidor.</li>
+  <li>No se transfiere a terceros, no se usa con fines publicitarios, no se vende, no
+  se usa para determinar solvencia crediticia ni para fines de seguros, y nadie la lee
+  salvo tú.</li>
+  <li>Puedes revocar el permiso en cualquier momento desde la App de Health Connect o
+  desde los ajustes de Android. La App sigue funcionando y puedes cargar tu actividad a
+  mano.</li>
+</ul>
+<p>El uso que hace la App de la información recibida de Health Connect cumple con la
+<a href="https://support.google.com/googleplay/android-developer/answer/12991134">Política
+de permisos de Health Connect</a>, incluidos sus requisitos de uso limitado.</p>
+<p>Los datos de peso, alimentación y actividad que registras en la App también pueden
+considerarse datos de salud. Por eso se tratan con el mismo criterio: quedan en el
+Dispositivo y no se comparten.</p>
+
+<h2 id="permisos">6. Permisos del teléfono</h2>
+<p>La App solicita solo los permisos que necesita. Puedes negarlos o revocarlos desde
+los ajustes de Android; en ese caso, la función relacionada deja de estar
+disponible.</p>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Permiso</th><th>Para qué</th></tr></thead>
+  <tbody>
+    <tr><td>Cámara</td><td>Escanear códigos de barras y sacar fotos de comidas. Se usa
+      solo cuando tú abres esas funciones.</td></tr>
+    <tr><td>Notificaciones</td><td>Enviarte los recordatorios que configures.</td></tr>
+    <tr><td>Health Connect: pasos y ejercicio</td><td>Ver el punto 5.</td></tr>
+    <tr><td>Internet y estado de la red</td><td>Las funciones opcionales del punto 7 y
+      la descarga del modelo de IA.</td></tr>
+    <tr><td>Servicio en primer plano</td><td>Que la descarga del modelo de IA, que es
+      grande, no se corte si cambias de aplicación.</td></tr>
+    <tr><td>Iniciar al encender el teléfono</td><td>Volver a programar tus
+      recordatorios después de reiniciar.</td></tr>
+    <tr><td>Vibración y mantener activo</td><td>Que los recordatorios suenen y vibren a
+      tiempo.</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="terceros">7. Servicios de terceros</h2>
+<p>Las siguientes funciones se comunican con servicios que no son del Responsable.
+Cada uno tiene sus propias condiciones y políticas de privacidad, que el Responsable
+no controla y por las que no responde. Te recomendamos leerlas antes de usar esas
+funciones.</p>
+
+<h3>7.1. Proveedores de inteligencia artificial (opcional)</h3>
+<p>La función "Describir" puede usar un proveedor externo solo si tú cargas en la App
+una clave de API de tu propia cuenta. En ese caso, el texto que escribes y, si la
+incluyes, la foto de tu comida se envían <strong>directamente desde tu Dispositivo</strong>
+al proveedor que elegiste, a través de una conexión cifrada, para obtener la
+respuesta. El Responsable no recibe ni ve esos mensajes. El uso de tu cuenta, su costo
+y el tratamiento de los datos se rigen por el contrato entre tú y el proveedor:</p>
+<ul>
+  <li>Anthropic: <a href="https://www.anthropic.com/legal/privacy">anthropic.com/legal/privacy</a></li>
+  <li>OpenAI: <a href="https://openai.com/policies/privacy-policy">openai.com/policies/privacy-policy</a></li>
+  <li>Google (Gemini API): <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+</ul>
+<p>Si no cargas ninguna clave, esta función no envía datos a ningún proveedor.</p>
+
+<h3>7.2. Modelo de IA dentro del teléfono (opcional)</h3>
+<p>Como alternativa, puedes descargar un modelo de IA (Gemma, de Google) para usar
+"Describir" sin conexión. El archivo se descarga una vez desde Hugging Face. Esa
+descarga es una solicitud de archivo: no incluye tus registros ni tus fotos, aunque,
+como en cualquier conexión a internet, el servidor puede ver datos técnicos como tu
+dirección IP. Una vez descargado, el modelo funciona en el Dispositivo y lo que le das
+no sale del teléfono.</p>
+
+<h3>7.3. Open Food Facts</h3>
+<p>Si escaneas o buscas un producto que no está en la tabla incluida en la App, la App
+consulta la base pública <a href="https://world.openfoodfacts.org">Open Food Facts</a>.
+Solo se envía el código de barras o el texto de la búsqueda del producto, sin datos
+que te identifiquen. Open Food Facts puede ver datos técnicos de la conexión, como la
+dirección IP.</p>
+
+<h3>7.4. Google Play y Android</h3>
+<p>La App se distribuye por Google Play y funciona sobre Android. Google puede recopilar
+información sobre la instalación, el uso del sistema y los errores de las aplicaciones
+según su propia <a href="https://policies.google.com/privacy">Política de
+privacidad</a> y la configuración de tu Dispositivo. Esa recopilación no depende del
+Responsable.</p>
+
+<h2 id="no">8. Lo que la App no hace</h2>
+<ul>
+  <li>No crea cuentas de usuario ni pide iniciar sesión.</li>
+  <li>No muestra publicidad ni usa identificadores publicitarios.</li>
+  <li>No incluye herramientas de analítica, rastreo ni perfilado.</li>
+  <li>No vende, alquila ni cede datos personales.</li>
+  <li>No accede a tu ubicación, contactos, micrófono ni archivos, salvo el archivo de
+  copia de seguridad que tú elijas importar o exportar.</li>
+  <li>No toma decisiones automatizadas con efectos jurídicos sobre ti.</li>
+</ul>
+
+<h2 id="base">9. Consentimiento y finalidad</h2>
+<p>El tratamiento se basa en tu consentimiento libre, expreso e informado, que das al
+instalar y usar la App, al completar el recorrido inicial y al conceder cada permiso
+del teléfono. Los datos se usan solo para las finalidades descritas en esta Política.
+Puedes retirar tu consentimiento en cualquier momento dejando de usar la App,
+revocando los permisos o borrando tus datos (punto 11).</p>
+
+<h2 id="conservacion">10. Conservación</h2>
+<p>Los datos se conservan en el Dispositivo mientras la App esté instalada o hasta que
+los borres. El Responsable no guarda copias. Las copias de seguridad que exportes se
+conservan donde tú las guardes, bajo tu responsabilidad.</p>
+
+<h2 id="derechos">11. Tus derechos y cómo borrar tus datos</h2>
+<p>Tienes derecho a acceder a tus datos, rectificarlos, actualizarlos y suprimirlos, en
+los términos de la Ley 25.326. Como los datos están en tu Dispositivo, puedes ejercer
+esos derechos directamente desde la App:</p>
+<ul>
+  <li><strong>Acceso:</strong> todo lo que registraste está a la vista en la App, y
+  puedes exportar una copia completa desde Ajustes.</li>
+  <li><strong>Rectificación:</strong> puedes editar o corregir tus comidas, tu peso, tu
+  agua y tu meta.</li>
+  <li><strong>Supresión:</strong> puedes borrar registros sueltos, usar "Rehacer el
+  recorrido inicial" para borrar tu plan y todo lo registrado, borrar el modelo de IA
+  desde Ajustes, o desinstalar la App, lo que elimina todos sus datos del
+  Dispositivo.</li>
+  <li><strong>Datos en terceros:</strong> para lo que hayas enviado a un proveedor de IA
+  con tu propia cuenta, debes dirigirte a ese proveedor.</li>
+</ul>
+<p>Para cualquier consulta sobre estos derechos puedes escribir al Responsable (punto
+16). Como el Responsable no tiene acceso a tus datos, no puede verlos, entregarlos ni
+borrarlos por ti.</p>
+
+<h2 id="seguridad">12. Seguridad</h2>
+<p>La App toma medidas razonables para proteger tu información: los datos quedan en el
+almacenamiento privado de la App, las claves de API se guardan en el almacenamiento
+cifrado del sistema y las conexiones a servicios externos usan cifrado (HTTPS).</p>
+<p>Ninguna medida es infalible. La seguridad de tus datos también depende de que
+protejas tu Dispositivo (bloqueo de pantalla, actualizaciones, no instalar
+aplicaciones de origen dudoso) y de que cuides tus claves de API.</p>
+<div class="note">
+<p style="margin:0"><strong>Copias de seguridad:</strong> el archivo que exportas
+contiene todos tus registros, incluidos datos de salud, y no está cifrado. Guárdalo en
+un lugar seguro y no lo compartas con terceros. Las claves de API no se incluyen en la
+copia.</p>
+</div>
+
+<h2 id="transferencias">13. Transferencias internacionales</h2>
+<p>El Responsable no realiza transferencias internacionales de tus datos. Si eliges
+usar un proveedor de IA externo (punto 7.1), tus mensajes pueden procesarse en
+servidores ubicados fuera de la República Argentina, según las condiciones de ese
+proveedor, como resultado de una decisión tuya.</p>
+
+<h2 id="menores">14. Menores de edad</h2>
+<p>La App está destinada a personas mayores de 18 años y no está dirigida a menores. Si
+eres menor de edad, no uses la App. Las metas de calorías se calculan con fórmulas para
+adultos y no son adecuadas para personas en crecimiento.</p>
+
+<h2 id="cambios">15. Cambios a esta Política</h2>
+<p>El Responsable puede modificar esta Política, por ejemplo, si la App incorpora nuevas
+funciones o si cambia la normativa. La versión vigente se publica siempre en esta
+página, con su número de versión y su fecha. Si un cambio es importante, se avisará
+dentro de la App o en la ficha de Google Play. Seguir usando la App después de un
+cambio implica que aceptas la nueva versión.</p>
+
+<h2 id="contacto">16. Contacto y autoridad de control</h2>
+<p>Para consultas sobre esta Política o sobre tus datos, escribe a
+<a href="mailto:gugueh.design@gmail.com">gugueh.design@gmail.com</a>.</p>
+<p class="note">LA AGENCIA DE ACCESO A LA INFORMACIÓN PÚBLICA, en su carácter de Órgano
+de Control de la Ley N° 25.326, tiene la atribución de atender las denuncias y reclamos
+que interpongan quienes resulten afectados en sus derechos por incumplimiento de las
+normas vigentes en materia de protección de datos personales.</p>
+
+<h2>Historial de versiones</h2>
+<ul>
+  <li><strong>1.0</strong> · 5 de diciembre de 2026 · Primera versión.</li>
+</ul>
 </article>
+<footer>Kimchi · <a href="terminos.html">Términos y condiciones</a> ·
+<a href="mailto:gugueh.design@gmail.com">Contacto</a></footer>
 </main>
 </body>
 </html>

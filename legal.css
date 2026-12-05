@@ -1,0 +1,80 @@
+/* Estilo compartido de las páginas legales de Kimchi. */
+:root {
+  --ink: #17171a;
+  --muted: #5f5b68;
+  --faint: #8a8594;
+  --bg: #fff7ea;
+  --card: #ffffff;
+  --line: #ece6dc;
+  --accent: #1d7f52;
+  --accent-soft: #eaf6ef;
+  --warn-soft: #fff3d6;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+main { max-width: 780px; margin: 0 auto; padding: 32px 16px 72px; }
+header.top { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
+header.top a { color: var(--muted); text-decoration: none; font-size: 14px; }
+header.top a:hover { color: var(--accent); }
+.brand { font-weight: 800; font-size: 18px; color: var(--ink) !important; }
+nav.docs { margin-left: auto; display: flex; gap: 14px; }
+article {
+  background: var(--card);
+  border-radius: 22px;
+  padding: 32px 28px;
+  box-shadow: 0 1px 2px rgba(23, 23, 26, 0.04), 0 8px 24px rgba(23, 23, 26, 0.05);
+}
+h1 { font-size: 30px; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.01em; }
+h2 {
+  font-size: 20px;
+  margin: 36px 0 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 16px;
+}
+h3 { font-size: 16px; margin: 20px 0 6px; }
+p, li { margin: 0 0 10px; }
+ul, ol { padding-left: 22px; }
+a { color: var(--accent); }
+strong { font-weight: 650; }
+.meta { color: var(--muted); font-size: 14px; margin-bottom: 22px; }
+.summary {
+  background: var(--accent-soft);
+  border-radius: 16px;
+  padding: 16px 18px;
+  margin: 18px 0 8px;
+}
+.summary h2 { border: 0; margin: 0 0 8px; padding: 0; font-size: 17px; }
+.summary ul { margin: 0; }
+.note {
+  background: var(--warn-soft);
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin: 12px 0;
+}
+.toc { columns: 2; column-gap: 28px; padding-left: 20px; font-size: 15px; }
+.toc li { margin-bottom: 4px; break-inside: avoid; }
+.table-wrap { overflow-x: auto; margin: 12px 0 16px; }
+table { border-collapse: collapse; width: 100%; font-size: 14.5px; min-width: 560px; }
+th, td { text-align: left; vertical-align: top; padding: 9px 10px; border-bottom: 1px solid var(--line); }
+th { color: var(--muted); font-weight: 650; font-size: 13px; text-transform: uppercase; letter-spacing: 0.03em; }
+.caps { text-transform: uppercase; font-size: 14.5px; line-height: 1.6; }
+footer { color: var(--faint); font-size: 13px; text-align: center; margin-top: 24px; }
+@media (max-width: 560px) {
+  article { padding: 24px 18px; border-radius: 18px; }
+  h1 { font-size: 25px; }
+  .toc { columns: 1; }
+  nav.docs { display: none; }
+}
+@media print {
+  body { background: #fff; }
+  article { box-shadow: none; padding: 0; }
+  header.top, footer { display: none; }
+}
